@@ -1,0 +1,9 @@
+jvm=no
+build=none
+language=none
+db=no
+queue=no
+payment=no
+tenant=no
+route=none
+skipped=none

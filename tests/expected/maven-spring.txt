@@ -1,0 +1,9 @@
+jvm=yes
+build=maven
+language=java
+db=yes
+queue=no
+payment=no
+tenant=yes
+route=sk073,sk087,sk092,sk089
+skipped=sk088:no-payment-markers

@@ -1,0 +1,9 @@
+jvm=yes
+build=none
+language=java
+db=no
+queue=no
+payment=no
+tenant=no
+route=sk089
+skipped=sk073:no-db-markers,sk087:no-tenant-data-markers,sk088:no-payment-markers,sk092:no-integration-markers

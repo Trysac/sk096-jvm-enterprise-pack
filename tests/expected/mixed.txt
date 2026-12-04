@@ -1,0 +1,9 @@
+jvm=yes
+build=maven+gradle
+language=java+kotlin
+db=yes
+queue=yes
+payment=yes
+tenant=yes
+route=sk073,sk087,sk088,sk092,sk089
+skipped=none

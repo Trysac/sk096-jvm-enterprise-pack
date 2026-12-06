@@ -1,6 +1,8 @@
 ---
 name: jvm-enterprise-pack
 description: "Orchestrates a full JVM backend review: schema and indexes, tenant isolation, payment webhooks, consumer contracts and an incremental refactor plan. Use for end-to-end review of Spring, Java or Kotlin services."
+metadata:
+  version: "1.0.0"
 ---
 
 # JVM Enterprise Pack (lite orchestrator)
@@ -11,6 +13,14 @@ Routes an end-to-end review of a JVM backend to five component skills and merges
 
 - The user asks for an integral review of a Spring, Java or Kotlin backend.
 - The request mentions several areas at once: data, tenants, payments, contracts.
+
+## When NOT to use
+
+- A single focused review: call the specific skill, such as spring-boot3-review or flaky-test-triage, directly.
+- Non-JVM services: the pack routes to Java and Kotlin skills.
+- Spring Boot 2 to 3 upgrades: use spring-boot-2to3-migration.
+- Infrastructure review: use cloud-finops-iac-pack.
+- Installed sub-skills missing: the router only sequences skills that are installed.
 
 ## Component skills (by name)
 
